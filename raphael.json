@@ -1,5 +1,21 @@
 [
   {
+    "datetime": 1796478869,
+    "files": [
+      {
+        "filename": "lineage-23.2-20261205-UNOFFICIAL-raphael.zip",
+        "os_patch_level": "2026-11-01",
+        "os_sdk_level": 36,
+        "ota_property_files": "metadata:69:341,metadata.pb:478:234",
+        "sha256": "c5ef86fac5f0f933f6bb2739d8b2abbdf4ea8c32a2fc08fa9cae529d3a76e7d8",
+        "size": 1413130207,
+        "url": "https://github.com/sm8150-playground/OTA/releases/download/23.2-raphael-c5ef86fa/lineage-23.2-20261205-UNOFFICIAL-raphael.zip"
+      }
+    ],
+    "type": "unofficial",
+    "version": "23.2"
+  },
+  {
     "datetime": 1794851588,
     "files": [
       {
@@ -26,22 +42,6 @@
         "sha256": "e1c9b038b25bfa22cf593cf2391224f18107c7417e1442150ecd29265323df9d",
         "size": 1410294914,
         "url": "https://github.com/sm8150-playground/OTA/releases/download/23.2-raphael-e1c9b038/lineage-23.2-20261008-UNOFFICIAL-raphael.zip"
-      }
-    ],
-    "type": "unofficial",
-    "version": "23.2"
-  },
-  {
-    "datetime": 1787238400,
-    "files": [
-      {
-        "filename": "lineage-23.2-20260820-UNOFFICIAL-raphael.zip",
-        "os_patch_level": "2026-08-01",
-        "os_sdk_level": 36,
-        "ota_property_files": "metadata:69:341,metadata.pb:478:234",
-        "sha256": "8551146edecef58b2276ee1acddc2777d6ac7f721c1bcdb952f5f61fb2a753ce",
-        "size": 1408149721,
-        "url": "https://github.com/sm8150-playground/ota/releases/download/23.2-raphael-8551146e/lineage-23.2-20260820-UNOFFICIAL-raphael.zip"
       }
     ],
     "type": "unofficial",

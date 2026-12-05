@@ -1,168 +1,322 @@
 ====================
-     2026-11-16    
+     2026-12-05    
 ====================
 * lineage/hudson
-a349ba8 hudson: Promote r8q to 24.0 [Atakan]
-
-* packages/apps/Settings
-d7516846f36 Settings: Fix custom Private DNS hostname being overwritten [armdebug]
-
-====================
-     2026-11-15    
-====================
-* frameworks/base
-797e43244 Automatic translation import [LineageOS Infra]
-
-* lineage-sdk
-f661516 Automatic translation import [LineageOS Infra]
+542190c Regenerate device dependency mappings [LineageOS Infra]
+1844956 hudson: Promote avalon to 24.0 [anky894]
 
 * lineage/mirror
-61c542b Updated to 15-Nov-2026 18:02 UTC [LineageOS Infra]
+56907f1 Updated to 05-Dec-2026 12:02 UTC [LineageOS Infra]
+bda7f40 Updated aosp-minimal to 05-Dec-2026 06:03 UTC [LineageOS Infra]
 
 * lineage/wiki
-f7633a6 wiki: Add myself as maintainer to a fleet of devices [Nick Reuter]
-
-* packages/apps/Aperture
-a0b16a6 Automatic translation import [LineageOS Infra]
-
-* packages/apps/AudioFX
-d66c5df Automatic translation import [LineageOS Infra]
-
-* packages/apps/Camelot
-41ac69b Automatic translation import [LineageOS Infra]
-
-* packages/apps/Catapult
-acd8db8 Automatic translation import [LineageOS Infra]
-
-* packages/apps/Contacts
-cbaeec7 Automatic translation import [LineageOS Infra]
-
-* packages/apps/DeskClock
-b02ff1e Automatic translation import [LineageOS Infra]
-
-* packages/apps/Dialer
-8fa7a1c Automatic translation import [LineageOS Infra]
-
-* packages/apps/DocumentsUI
-668e1c6 Automatic translation import [LineageOS Infra]
-
-* packages/apps/ExactCalculator
-757bbf1 Automatic translation import [LineageOS Infra]
-
-* packages/apps/FMRadio
-043921b Automatic translation import [LineageOS Infra]
-
-* packages/apps/FlipFlap
-f316ade Automatic translation import [LineageOS Infra]
-
-* packages/apps/Glimpse
-c16e364 Automatic translation import [LineageOS Infra]
-
-* packages/apps/Jelly
-4af271b Automatic translation import [LineageOS Infra]
-
-* packages/apps/LineageParts
-4935945 Automatic translation import [LineageOS Infra]
-
-* packages/apps/Messaging
-21c45dc Automatic translation import [LineageOS Infra]
-
-* packages/apps/Profiles
-d0d2e04 Automatic translation import [LineageOS Infra]
-
-* packages/apps/Recorder
-510144b Automatic translation import [LineageOS Infra]
+a8451988 wiki: ktm: Move to fastboot_oplus [NullCode1337]
+96063db2 devices: avalon: Add chandu078 as co-maintainer [anky894]
+7d598708 wiki: Promote avalon to 24.0 [anky894]
 
 * packages/apps/Settings
-e1b8cd2dde2 Automatic translation import [LineageOS Infra]
-
-* packages/apps/SetupWizard
-6dbc721 Automatic translation import [LineageOS Infra]
-
-* packages/apps/Twelve
-7dd0d93 Automatic translation import [LineageOS Infra]
-
-* packages/apps/Updater
-4dbea17 Automatic translation import [LineageOS Infra]
-
-* packages/inputmethods/LatinIME
-d9ba778 Automatic translation import [LineageOS Infra]
-
-* packages/providers/DownloadProvider
-02647ba Automatic translation import [LineageOS Infra]
-
-* packages/resources/devicesettings
-e1a81f9 Automatic translation import [LineageOS Infra]
-
-* vendor/crowdin
-7e25c38 Automatic translation import [LineageOS Infra]
-
-* vendor/qcom/opensource/commonsys/fm
-540325a Automatic translation import [LineageOS Infra]
+e3398e8712a Settings: Fix custom Private DNS hostname being overwritten [armdebug]
 
 ====================
-     2026-11-13    
+     2026-12-04    
 ====================
-* external/chromium-webview/prebuilt/arm
-1c11dff Update Chromium Webview arm to 157.0.8103.78 [Kevin F. Haggerty]
+* lineage/hudson
+3aae7ce Correct dopinder's (new) brand [Nolen Johnson]
+8b1def3 jarvis, send him to through the wormhole [Nolen Johnson]
+e1df374 Red headed step-child SoC finally lives [Nolen Johnson]
 
-* external/chromium-webview/prebuilt/arm64
-c6efd19 Update Chromium Webview arm64 to 157.0.8103.78 [Kevin F. Haggerty]
+* lineage/mirror
+a19c01c Updated to 04-Dec-2026 06:02 UTC [LineageOS Infra]
 
-* external/chromium-webview/prebuilt/x86
-35395eb Update Chromium Webview x86 to 157.0.8103.78 [Kevin F. Haggerty]
-
-* external/chromium-webview/prebuilt/x86_64
-a63f54a Update Chromium Webview x86_64 to 157.0.8103.78 [Kevin F. Haggerty]
-
-====================
-     2026-11-12    
-====================
-* external/chromium-webview/patches
-544b12e Update Chromium Webview to 157.0.8103.78 [Kevin F. Haggerty]
-
-* hardware/nxp/nfc
-a979882 Fix infinite loop and logcat spam in NXP NFC HAL teardown [Kyle Hsiao]
-
-* lineage/scripts
-c2af5e2 build-webview: Update default webview to 157.0.8103.78 [Kevin F. Haggerty]
-
-* vendor/apn
-2842825 fixup! CN: Add IMS APNs and dual-stack support for CT [anrui2032]
-
-* vendor/lineage
-1a4ed79 release: Bump Security String to 2026-11-01 [Nolen Johnson]
+* lineage/wiki
+34467197 devices: dopinder: Correct (new) brand [Nolen Johnson]
+ce7f7b4e devices: Import the onn. 4K Pro Streaming Device  [ 24.0|Nolen Johnson]
+0c585d86 devices: g12*/sm1: Uprev kernel to 5.15 [Nolen Johnson]
+166cd1c6 devices: radxa02pro: Correct Tuan's name spelling [Nolen Johnson]
+d84fd8cd devices: Import Radxa Zero 2 Pro (G12B)  [ 24.0|Nolen Johnson]
 
 ====================
-     2026-11-10    
+     2026-12-03    
+====================
+* lineage/charter
+952edc8 charter: Move from GitLab Issues to GitHub Issues [Andrey Sprynga]
+
+* lineage/hudson
+ed1813c The dead rise, more alive than ever [Nolen Johnson]
+df969a6 oppen'ing the door to other AMLogic [Nolen Johnson]
+d1b86f4 Regenerate device dependency mappings [LineageOS Infra]
+
+* lineage/mirror
+c9e1a49 Updated lineage-minimal to 03-Dec-2026 12:04 UTC [LineageOS Infra]
+07d6685 Updated lineage-minimal to 02-Dec-2026 18:03 UTC [LineageOS Infra]
+
+* lineage/wiki
+76a15b5c devices: Promote the g12a/sm1 family  [ 24.0|Nolen Johnson]
+a61b3960 devices: Add DroidLogic NE S905Y4 Devkits (oppen)  [ 24.0|Nolen Johnson]
+
+====================
+     2026-12-02    
 ====================
 * android
-84e40f4 manifest: Forks for 2026-11 ASB [Nolen Johnson]
+34807ee manifest: Forks for 2026-12 ASB [Nolen Johnson]
 
-* packages/apps/CellBroadcastReceiver
-4eb2645 [25Q2 Backport] Deflag CBR feature and add CELL_BROADCAST_PRIVILEGE_ACCESS [Martin Olsson]
+* frameworks/av
+132526da92 MPEG4Extractor: Fix sample size boundary check in fragmentedRead [Sohail Nagaraj]
+3f9cedcaf3 Fix OOB read in C2SoftApvDec due to mismatched frame dimensions [Fyodor Kyslov]
+
+* frameworks/base
+9267ac4a5fd7 Disallow static shared library with different declaring package name [Sanjana Sunil]
+593737279476 [PM] Prevent bypass of static library package name checks [Song Chun Fan]
+5da20fa7e5df Prevent IWindow binder leakage and enforce caller UIDs [Duy Truong]
+ec2a987c8a85 RollbackManager: clamp rollbackLifetimeMillis to max 365 days [Harshit Mahajan]
+f2e4fad052d8 Fix RollbackPackageHealthObserver tests for strict fallback gating [Harshit Mahajan]
+ce8927344cbb Fix RollbackManager vulnerability letting INSTALL_PACKAGES holders commit Mainline rollbacks [Duy Truong]
+
+* frameworks/native
+ac70bee677 Fix touch occlusion bypass via closed input channels [Duy Truong]
+
+* lineage/hudson
+4212f9a Regenerate device dependency mappings [LineageOS Infra]
+6f14dc0 hudson: lil bro is finally here [Onelots]
+
+* lineage/mirror
+4b4c355 Updated to 02-Dec-2026 00:03 UTC [LineageOS Infra]
+3386b5e Updated aosp-minimal to 02-Dec-2026 00:04 UTC [LineageOS Infra]
+a03a303 Updated to 01-Dec-2026 18:02 UTC [LineageOS Infra]
+
+* lineage/wiki
+8b6c5db1 wiki: Fix beast kernel source code link [Andrey Sprynga]
+74146232 wiki: Add odin2mini back [Onelots]
 
 * packages/modules/CellBroadcastService
-6659dd3 [25Q2 Backport] Add dummy metric error constants to CellBroadcastMetrics [Martin Olsson]
+9e896d4 Fix zero-click silent suppression vulnerability in ETWS Primary messages [Jagdish Pawar]
 
-* packages/providers/TelephonyProvider
-1564e1b Add checkSelection validation to updateInternal and deleteInternal [Aishwarya Mallampati]
+* packages/modules/CrashRecovery
+92c00c5 Fix RollbackManager vulnerability letting INSTALL_PACKAGES holders commit Mainline rollbacks [Harshit Mahajan]
+
+* packages/modules/Nfc
+3b2789618 Fix Bluetooth pairing consent bypass in NFC handover [Duy Truong]
+
+* packages/providers/MediaProvider
+e6f6e48cf RESTRICT AUTOMERGE Restrict OEM metadata access in SQL query clauses [Riya Maheshwari]
 
 ====================
-     2026-11-07    
+     2026-12-01    
 ====================
-* device/lineage/sepolicy
-96a7247 sepolicy: system_ext: Allow setupwraith_app some things [Nolen Johnson]
+* frameworks/base
+ce2c51b4a2bc Automatic translation import [LineageOS Infra]
+
+* lineage-sdk
+88600a1d Automatic translation import [LineageOS Infra]
+
+* lineage/hudson
+1f2a2a5 alive only because of raphael and nabu btw [Sebastiano Barezzi]
+bdc3db1 Regenerate device dependency mappings [LineageOS Infra]
+1d9fa56 hudson: Ship iPhone Air (roadstr) [Nikita Savchenko]
+
+* lineage/mirror
+f35150e Updated to 01-Dec-2026 12:02 UTC [LineageOS Infra]
+c128965 Updated lineage-minimal to 01-Dec-2026 00:03 UTC [LineageOS Infra]
+eb013f3 Updated lineage-minimal to 30-Nov-2026 18:03 UTC [LineageOS Infra]
+d0be2d8 Updated to 30-Nov-2026 18:02 UTC [LineageOS Infra]
+
+* lineage/wiki
+40a0d43f wiki: Promote vayu to 23.2 [Sebastiano Barezzi]
+2cf92135 wiki: Add Motorola Edge 70 / Moto X70 Air (roadstr) [Nikita Savchenko]
+aec0faf9 pages: libvirt-qemu: Use other Intel sound cards since `lineage-24.0` branch [Yumi Yukimura]
+
+* packages/apps/Aperture
+6c44c1d Automatic translation import [LineageOS Infra]
+
+* packages/apps/AudioFX
+00319ed Automatic translation import [LineageOS Infra]
+
+* packages/apps/Camelot
+228aab1 Automatic translation import [LineageOS Infra]
+
+* packages/apps/Catapult
+ee27d3d Automatic translation import [LineageOS Infra]
+
+* packages/apps/DeskClock
+8bc4b53d4 Automatic translation import [LineageOS Infra]
+
+* packages/apps/Dialer
+eed69e486 Automatic translation import [LineageOS Infra]
+
+* packages/apps/ExactCalculator
+c238d2f Automatic translation import [LineageOS Infra]
+
+* packages/apps/FMRadio
+04898d4 Automatic translation import [LineageOS Infra]
+
+* packages/apps/FlipFlap
+0396203 Automatic translation import [LineageOS Infra]
+
+* packages/apps/Glimpse
+f5324e9 Automatic translation import [LineageOS Infra]
+
+* packages/apps/Jelly
+14d8f83 Automatic translation import [LineageOS Infra]
+
+* packages/apps/Launcher3
+aea58dee68 Automatic translation import [LineageOS Infra]
+
+* packages/apps/LineageParts
+7c70175 Automatic translation import [LineageOS Infra]
+
+* packages/apps/Recorder
+138532a Automatic translation import [LineageOS Infra]
+
+* packages/apps/Settings
+252409ee930 Automatic translation import [LineageOS Infra]
+
+* packages/apps/SetupWizard
+25700c5 Automatic translation import [LineageOS Infra]
+
+* packages/apps/Twelve
+218dd50 Automatic translation import [LineageOS Infra]
+
+* packages/apps/Updater
+3906409 Automatic translation import [LineageOS Infra]
+
+* packages/resources/devicesettings
+76236d4 Automatic translation import [LineageOS Infra]
+
+* vendor/crowdin
+c29c597 Automatic translation import [LineageOS Infra]
+
+* vendor/qcom/opensource/commonsys/fm
+48e0e2d Automatic translation import [LineageOS Infra]
 
 ====================
-     2026-11-04    
+     2026-11-30    
 ====================
-* hardware/broadcom/libbt
-0705545 bt: Import firmware [Bruno Martins]
+* lineage/hudson
+47a9ce4 hudson: Promote avicii to 24.0 [Vivekachooz]
+0d6c593 Regenerate device dependency mappings [LineageOS Infra]
 
-* hardware/broadcom/wlan
-9d0b2df wlan: Import firmware [Bruno Martins]
+* lineage/wiki
+6ce06bab wiki: Promote avicii to 24.0 [Vivekachooz]
+f85592d7 wiki: Promote thyme to 24.0 [Flicker372]
+227d07bc wiki: sif: Set userspace architecture to arm [Michaël Guay-Lambert]
 
-* lineage/charter
-9ee719e Deepen guidance on AI usage [Nolen Johnson]
+====================
+     2026-11-29    
+====================
+* lineage/hudson
+c60c4b9 hudson: Promote thyme to 24.0 [Flicker372]
+b2336aa Regenerate device dependency mappings [LineageOS Infra]
+68103db You're really crossing the line(s) here [Ben Grisdale]
+
+* lineage/mirror
+d7d9797 Updated to 28-Nov-2026 18:02 UTC [LineageOS Infra]
+
+* lineage/wiki
+dfe94076 wiki: Remove IMS quirk from Galaxy S20 FE (Snapdragon) [Atakan]
+44d793fd wiki: Add Xiaomi 12T (plato) [Ben Grisdale]
+ba1376f2 devices: ellis: Add R0rt1z2 as co-maintainer [Ben Grisdale]
+
+====================
+     2026-11-28    
+====================
+* lineage/hudson
+c89bcde Without Special Offers, at no extra charge [R0rt1z2]
+b9d65d4 Highest melting point, still on Fire [R0rt1z2]
+
+* lineage/wiki
+f06e6933 wiki: Bump iceland FW req to A17 [LuK1337]
+b62237b0 devices: Add Amazon Fire HD 8 / HD 8 Plus (12th Gen)  [ 24.0|R0rt1z2]
+eca12225 devices: Add Amazon Fire HD 10 (2023)  [ 24.0|R0rt1z2]
+
+====================
+     2026-11-27    
+====================
+* lineage/hudson
+577a9fc Regenerate device dependency mappings [LineageOS Infra]
+2eb8565 hudson: Promote the Xiaomi Mi 10 (codename: `umi`) device to `lineage-24.0` branch [Yumi Yukimura]
+
+* lineage/mirror
+1177f0e Updated to 27-Nov-2026 00:02 UTC [LineageOS Infra]
+9dc0587 Updated to 26-Nov-2026 18:02 UTC [LineageOS Infra]
+
+* lineage/wiki
+ac463f2f wiki: devices: umi: Promote to `lineage-24.0` branch [Yumi Yukimura]
+7f52be8e wiki: Add Redmi 13C/13C NFC/POCO C65 (gale) [rexix01]
+
+====================
+     2026-11-26    
+====================
+* external/chromium-webview/prebuilt/arm
+1ff4f09 Update Chromium Webview arm to 158.0.8127.92 [Kevin F. Haggerty]
+
+* external/chromium-webview/prebuilt/arm64
+44937cd Update Chromium Webview arm64 to 158.0.8127.92 [Kevin F. Haggerty]
+
+* external/chromium-webview/prebuilt/x86
+0191d0e Update Chromium Webview x86 to 158.0.8127.92 [Kevin F. Haggerty]
+
+* external/chromium-webview/prebuilt/x86_64
+b535d7a Update Chromium Webview x86_64 to 158.0.8127.92 [Kevin F. Haggerty]
+
+* lineage/hudson
+f723f76 Yet another MT6768 [rexix01]
+d020188 Regenerate device dependency mappings [LineageOS Infra]
+
+* lineage/mirror
+1cd305f Updated to 26-Nov-2026 00:02 UTC [LineageOS Infra]
+57ed8ad Updated to 25-Nov-2026 18:02 UTC [LineageOS Infra]
+
+* lineage/wiki
+7d09390a wiki: Bump fairlady FW req to A17 [LuK1337]
+3ead0537 wiki: Bump infiniti FW req to A17 [LuK1337]
+
+====================
+     2026-11-25    
+====================
+* lineage/hudson
+e94fdca hudson: bump lexus to 24.0 [grep]
+
+* lineage/mirror
+4fc84ad Updated to 25-Nov-2026 00:02 UTC [LineageOS Infra]
+
+* lineage/wiki
+b0f1601d wiki: Promote lexus to 24.0 [grep]
+
+====================
+     2026-11-24    
+====================
+* external/chromium-webview/patches
+15818b5 Update Chromium Webview to 158.0.8127.92 [Kevin F. Haggerty]
+
+* lineage/hudson
+cfdbdbf Regenerate device dependency mappings [LineageOS Infra]
+05dd4bb hudson: rhodep: Update variants [Deivid21]
+
+* lineage/scripts
+ff09e91 build-webview: Update default webview to 158.0.8127.92 [Kevin F. Haggerty]
+
+* lineage/wiki
+c4d0e3f1 wiki: rhodep: Update variants [Deivid21]
+
+====================
+     2026-11-23    
+====================
+* external/exfatprogs
+27ca065 Merge branch 'exfat-next' of https://github.com/exfatprogs/exfatprogs into lineage-23.2 [Michael Bestas]
+bfdf1c5 libexfat, mkfs: Fix android build [Michael Bestas]
+
+* lineage/hudson
+6835af3 Regenerate device dependency mappings [LineageOS Infra]
+
+====================
+     2026-11-22    
+====================
+* lineage/crowdin
+6503379 config: Add OplusMemc [LuK1337]
+
+* lineage/hudson
+98901bf Be not afraid of the dark, Daylight is coming [Nolen Johnson]
+
+* lineage/wiki
+67a8877a devices: Import the Daylight DC-1  [ 24.0|Nolen Johnson]
 
