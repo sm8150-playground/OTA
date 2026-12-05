@@ -1,5 +1,21 @@
 [
   {
+    "datetime": 1796484729,
+    "files": [
+      {
+        "filename": "lineage-23.2-20261205-UNOFFICIAL-cepheus.zip",
+        "os_patch_level": "2026-11-01",
+        "os_sdk_level": 36,
+        "ota_property_files": "metadata:69:331,metadata.pb:468:213",
+        "sha256": "139b8c3d9ef2a7afef6eaed446135b42bdd75514693d8058c5f253c8ebf62118",
+        "size": 1397493235,
+        "url": "https://github.com/sm8150-playground/OTA/releases/download/23.2-cepheus-139b8c3d/lineage-23.2-20261205-UNOFFICIAL-cepheus.zip"
+      }
+    ],
+    "type": "unofficial",
+    "version": "23.2"
+  },
+  {
     "datetime": 1794842645,
     "files": [
       {
@@ -26,22 +42,6 @@
         "sha256": "62636359795646261e00af4884a02ec8cc48ad8068c07265725bb48d1fe01f1c",
         "size": 1394509417,
         "url": "https://github.com/sm8150-playground/OTA/releases/download/23.2-cepheus-62636359/lineage-23.2-20261009-UNOFFICIAL-cepheus.zip"
-      }
-    ],
-    "type": "unofficial",
-    "version": "23.2"
-  },
-  {
-    "datetime": 1787232090,
-    "files": [
-      {
-        "filename": "lineage-23.2-20260820-UNOFFICIAL-cepheus.zip",
-        "os_patch_level": "2026-08-01",
-        "os_sdk_level": 36,
-        "ota_property_files": "metadata:69:331,metadata.pb:468:213",
-        "sha256": "85bb2ec9f03f8d1836669316007daa57a2751928cef3a95644c4f9694f7d25dc",
-        "size": 1392031092,
-        "url": "https://github.com/sm8150-playground/ota/releases/download/23.2-cepheus-85bb2ec9/lineage-23.2-20260820-UNOFFICIAL-cepheus.zip"
       }
     ],
     "type": "unofficial",
